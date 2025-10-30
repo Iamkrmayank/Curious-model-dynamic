@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  suvichaar-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: suvichaar-api
+    ports:
+      - "8000:8000"
+    environment:
+      # You can pass environment variables here, or use .env file
+      # AZURE_API_KEY: ${AZURE_API_KEY}
+      # AZURE_ENDPOINT: ${AZURE_ENDPOINT}
+      # ... (add other env vars as needed)
+    env_file:
+      - suvichaar_api/.env  # Load from .env file in suvichaar_api directory
+    volumes:
+      # Optional: Mount .env file if you want to update it without rebuilding
+      - ./suvichaar_api/.env:/app/suvichaar_api/.env:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+

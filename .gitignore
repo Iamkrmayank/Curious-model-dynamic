@@ -1,0 +1,146 @@
+# ------------------------
+# Python cache and bytecode
+# ------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------
+# Virtual environments
+# ------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ------------------------
+# Environment and secrets
+# ------------------------
+.env
+.env.local
+.env.*.local
+.envrc
+*.env
+*.secret
+secrets.*
+credentials.*
+# Track only the safe template
+!.env.example
+
+# ------------------------
+# Packaging / build
+# ------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheels/
+
+# ------------------------
+# Testing / coverage
+# ------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+nosetests.xml
+coverage.xml
+
+# ------------------------
+# Logs and runtime dumps
+# ------------------------
+*.log
+logs/
+*.pid
+*.out
+*.err
+
+# ------------------------
+# IDE / Editor files
+# ------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------
+# OS / Misc system files
+# ------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# ------------------------
+# Compiled extensions / binaries
+# ------------------------
+*.so
+*.dll
+*.dylib
+*.exe
+*.bin
+*.o
+*.obj
+
+# ------------------------
+# Jupyter notebooks
+# ------------------------
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ------------------------
+# Cache
+# ------------------------
+.cache/
+__pypackages__/
+
+# ------------------------
+# Docker
+# ------------------------
+docker-compose.override.yml
+*.pid
+*.sock
+
+# ------------------------
+# Node (for hybrid projects)
+# ------------------------
+node_modules/
+npm-debug.log*
+
+# ------------------------
+# Local data / temp
+# ------------------------
+data/
+datasets/
+*.tmp
+*.temp
+tmp/
+temp/
+*.bak
+
+# ------------------------
+# AWS / Cloud credentials
+# ------------------------
+.aws/
+.aws_credentials
+*.pem
+*.p12
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+*.pfx
+
+# ------------------------
+# Misc
+# ------------------------
+*.swp
+*.swo
+*.orig
+*.rej

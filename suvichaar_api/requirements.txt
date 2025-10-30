@@ -1,0 +1,29 @@
+# FastAPI and ASGI server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Pydantic
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# HTTP requests
+requests==2.31.0
+
+# AWS S3
+boto3==1.34.34
+
+# Image processing
+Pillow==10.2.0
+
+# Azure services
+azure-ai-documentintelligence>=1.0.0
+azure-cognitiveservices-speech==1.34.0
+azure-core>=1.29.0
+requests>=2.31.0
+
+# Utilities
+python-dateutil==2.8.2
