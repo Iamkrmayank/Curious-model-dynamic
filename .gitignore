@@ -144,3 +144,13 @@ temp/
 *.swo
 *.orig
 *.rej
+
+ni .gitignore -Type File -Force | Out-Null
+@"
+.env
+.env.*
+*.env
+.env.local
+!.env.example
+suvichaar_api/CREATE_ENV.txt
+"@ | Add-Content .gitignore
